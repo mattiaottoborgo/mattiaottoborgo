@@ -4,7 +4,7 @@
 
 I build and evaluate language-model systems, from fine-tuning open-weight models to shipping AI-powered products. I'm particularly interested in improving model behavior through training data, feedback and research.
 
-## Selected work
+## Highlights
 
 - **LLM products at Trustpilot:** Took open-source-model-powered review summaries from prototype to production, serving 60M+ monthly users and contributing to a 10% increase in conversion and a 5% increase in monthly visits.
 - **Post-training and evaluation:** Fine-tuned Gemma, Llama and Qwen for summarization and classification; built training datasets, RLHF pipelines and LLM-as-judge evaluations. Model optimizations reduced costs by up to 35%.
@@ -19,7 +19,6 @@ I build and evaluate language-model systems, from fine-tuning open-weight models
 ## Selected projects
 
 - **[Custom Losses for Structured Recipe Generation](https://github.com/mattiaottoborgo/custom_loss_recipes)** — Research code for training and evaluating language models with task-specific loss functions.
-- **[Custom Losses and LoRA for NLP](https://github.com/mattiaottoborgo/custom-loss-lora-nlp)** — Experiments with custom loss functions and parameter-efficient fine-tuning for NLP tasks.
 
 ## Tools and methods
 
