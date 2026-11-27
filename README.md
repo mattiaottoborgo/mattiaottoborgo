@@ -4,6 +4,15 @@
 
 I build and evaluate language-model systems, from fine-tuning open-weight models to shipping AI-powered products. I'm particularly interested in improving model behavior through training data, feedback and research.
 
+## Background and experience
+
+- **AI Engineer / Data Scientist, Trustpilot** · Copenhagen · September 2024–present  
+  Build LLM applications, develop agentic systems, and work on model fine-tuning and evaluation.
+- **Data Engineer, Novo Nordisk** · Copenhagen · September 2023–September 2024  
+  Built Python and SQL data pipelines and supported production workloads on AWS in a regulated environment.
+- **Education** · Polytechnic of Turin  
+  MSc in Data Science and Engineering and BSc in Computer Engineering. Master's thesis on custom losses for structured recipe generation with small language models.
+
 ## Highlights
 
 - **LLM products at Trustpilot:** Took open-source-model-powered review summaries from prototype to production, serving 60M+ monthly users and contributing to a 10% increase in conversion and a 5% increase in monthly visits.
@@ -27,4 +36,3 @@ I build and evaluate language-model systems, from fine-tuning open-weight models
 **Languages and frameworks:** Python, PyTorch, JAX, TensorFlow, LangChain  
 **Infrastructure:** AWS, GCP, Docker, Kubernetes, CI/CD
 
-MSc in Data Science and Engineering, Polytechnic of Turin.
